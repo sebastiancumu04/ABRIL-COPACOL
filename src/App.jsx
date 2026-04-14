@@ -184,7 +184,7 @@ function CoverSlide() {
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", minHeight: "70vh", textAlign: "center" }}>
       <FadeIn delay={100}>
-        <div style={{ fontSize: 13, fontWeight: 700, color: COLORS.primary, letterSpacing: 3, marginBottom: 16 }}>COPACOL DISTRIBUCIONES FERRETERAS</div>
+        <div style={{ fontSize: 13, fontWeight: 700, color: COLORS.primary, letterSpacing: 3, marginBottom: 16 }}>COPACOL DISTRIBUIDOR FERRETERO</div>
       </FadeIn>
       <FadeIn delay={300}>
         <h1 style={{ fontSize: 48, fontWeight: 800, color: COLORS.text, margin: "0 0 8px", lineHeight: 1.1 }}>Estrategia Integral</h1>
@@ -251,8 +251,8 @@ function Pilar1Slide() {
       <TableBlock delay={500} headers={["Elemento", "Detalle"]} rows={[
         ["Formato", "1 día completo (8AM-5PM) en PDV Copacol"],
         ["Público", "Maestros de obra, constructoras, ferreteros, contratistas"],
-        ["Promoción", "Meta Ads + WhatsApp broadcast + redes + podcast"],
-        ["Modelo", "Replicable cada 6-8 semanas con distintos proveedores"],
+        ["Promoción", "Estrategia muy similar a la realizada en la Rueda de Negocios — Meta Ads + WhatsApp broadcast + redes + podcast"],
+        ["Modelo", "Replicable 1 vez por mes con distintos proveedores"],
       ]} />
       <FadeIn delay={700}>
         <div style={{ display: "flex", gap: 12, marginTop: 20, flexWrap: "wrap" }}>
@@ -287,6 +287,21 @@ function Pilar2Slide() {
         }}>
           <div style={{ fontSize: 36, fontWeight: 800, color: "#8B5CF6", marginBottom: 4 }}>"CONSTRUYENDO"</div>
           <div style={{ fontSize: 14, color: COLORS.textMuted, fontStyle: "italic" }}>El podcast de Copacol para los que construyen el suroccidente</div>
+        </div>
+      </FadeIn>
+      <FadeIn delay={350}>
+        <div style={{
+          background: `#8B5CF608`, border: "1px solid #8B5CF630",
+          borderRadius: 12, padding: "16px 20px", marginBottom: 24,
+          borderLeft: "4px solid #8B5CF6",
+        }}>
+          <div style={{ fontSize: 11, fontWeight: 700, color: "#8B5CF6", letterSpacing: 1.2, marginBottom: 6 }}>¿POR QUÉ "CONSTRUYENDO"?</div>
+          <p style={{ fontSize: 13, color: COLORS.textMuted, lineHeight: 1.7, margin: 0 }}>
+            El nombre nace de nuestro cliente: la persona que construye. Maestros de obra, contratistas, ferreteros, ingenieros —
+            todos <em style={{ color: COLORS.text }}>construyen</em> algo cada día. El podcast habla su idioma, cuenta sus historias y
+            los acompaña en ese proceso. "Construyendo" conecta directamente con la identidad de Copacol como aliado del sector constructor
+            en el suroccidente colombiano.
+          </p>
         </div>
       </FadeIn>
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 20 }}>
@@ -338,6 +353,18 @@ function Pilar2Slide() {
                 <div style={{ fontSize: 11, color: COLORS.textMuted }}>{s.plan} — {s.detail}</div>
               </div>
             ))}
+          </div>
+        </div>
+        <div style={{
+          marginTop: 12, padding: "12px 16px", borderRadius: 10,
+          background: `#FF000008`, border: "1px solid #FF444430",
+          display: "flex", alignItems: "flex-start", gap: 10,
+        }}>
+          <span style={{ fontSize: 16, flexShrink: 0 }}>⚠️</span>
+          <div style={{ fontSize: 12, color: COLORS.textMuted, lineHeight: 1.6 }}>
+            <span style={{ fontWeight: 700, color: "#FF6B6B" }}>Importante: </span>
+            Estos valores <strong style={{ color: COLORS.text }}>no incluyen edición</strong>. La edición del video y el audio es un costo adicional
+            que debe contemplarse por separado en el presupuesto de producción de cada episodio.
           </div>
         </div>
       </FadeIn>
